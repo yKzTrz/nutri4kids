@@ -1,0 +1,23 @@
+[
+  {
+    "id": 20,
+    "nome": "Cupcake de Banana com Cobertura",
+    "descricao": "Cupcake fofinho de banana com cobertura cremosa e fatias de banana fresca por cima.",
+    "preco": 9.9,
+    "foto": "img/cupcake-banana.png"
+  },
+  {
+    "id": 25,
+    "nome": "Lanche Natural Roxo com Salada",
+    "descricao": "Pão colorido naturalmente com beterraba, recheado com alface, cenoura e beterraba ralada.",
+    "preco": 15.9,
+    "foto": "img/lanche-natural-roxo.png"
+  },
+  {
+    "id": 30,
+    "nome": "Kit Lanche Natural com Mamão e Suco",
+    "descricao": "Kit completo com sanduíche natural em pão integral, potinho de mamão picado e suco natural — tudo pronto para a lancheira.",
+    "preco": 18.9,
+    "foto": "img/kit-mamao-suco-sanduiche.png"
+  }
+]

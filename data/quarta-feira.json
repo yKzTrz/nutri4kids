@@ -1,0 +1,16 @@
+[
+  {
+    "id": 21,
+    "nome": "Cupcake de Chocolate com Cobertura Brilhante",
+    "descricao": "Cupcake de chocolate macio finalizado com uma cobertura brilhante de chocolate cremoso.",
+    "preco": 9.9,
+    "foto": "img/cupcake-chocolate.png"
+  },
+  {
+    "id": 26,
+    "nome": "Pão Carinha de Porquinho",
+    "descricao": "Pãozinho artesanal modelado em formato de porquinho, fofinho por dentro e dourado por fora.",
+    "preco": 6.9,
+    "foto": "img/pao-porquinho.png"
+  }
+]

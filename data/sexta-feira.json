@@ -1,0 +1,16 @@
+[
+  {
+    "id": 23,
+    "nome": "Empada de Abóbora com Sementes",
+    "descricao": "Empada assada de massa integral recheada com abóbora, finalizada com sementes de abóbora e ervas.",
+    "preco": 12.9,
+    "foto": "img/empada-abobora.png"
+  },
+  {
+    "id": 28,
+    "nome": "Pãezinhos Tartaruga Integrais",
+    "descricao": "Pãezinhos integrais modelados em formato de tartaruga, cobertos com mix de sementes de girassol, chia e gergelim.",
+    "preco": 8.9,
+    "foto": "img/pao-tartaruga.png"
+  }
+]

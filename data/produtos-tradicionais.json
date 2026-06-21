@@ -1,0 +1,144 @@
+[
+  {
+    "id": 19,
+    "nome": "Biscoitinhos Hello Kitty",
+    "descricao": "Biscoitos amanteigados caseiros, modelados à mão em formatos divertidos para alegrar a lancheira.",
+    "ingredientes": [
+      "trigo",
+      "manteiga",
+      "ovo",
+      "acucar-demerara"
+    ],
+    "preco": 13.9,
+    "foto": "img/biscoito-hello-kitty.png",
+    "categoria": "tradicionais"
+  },
+  {
+    "id": 20,
+    "nome": "Cupcake de Banana com Cobertura",
+    "descricao": "Cupcake fofinho de banana com cobertura cremosa e fatias de banana fresca por cima.",
+    "ingredientes": [
+      "trigo",
+      "banana",
+      "ovo",
+      "manteiga",
+      "acucar-demerara"
+    ],
+    "preco": 9.9,
+    "foto": "img/cupcake-banana.png",
+    "categoria": "tradicionais"
+  },
+  {
+    "id": 21,
+    "nome": "Cupcake de Chocolate com Cobertura Brilhante",
+    "descricao": "Cupcake de chocolate macio finalizado com uma cobertura brilhante de chocolate cremoso.",
+    "ingredientes": [
+      "cacau",
+      "trigo",
+      "ovo",
+      "manteiga"
+    ],
+    "preco": 9.9,
+    "foto": "img/cupcake-chocolate.png",
+    "categoria": "tradicionais"
+  },
+  {
+    "id": 22,
+    "nome": "Biscoitinhos dos Bichinhos",
+    "descricao": "Biscoitinhos amanteigados estampados com carinhas de coelhinho, elefante e macaco — diversão garantida na lancheira.",
+    "ingredientes": [
+      "trigo",
+      "manteiga",
+      "ovo"
+    ],
+    "preco": 11.9,
+    "foto": "img/biscoito-bichinhos.png",
+    "categoria": "tradicionais"
+  },
+  {
+    "id": 23,
+    "nome": "Empada de Abóbora com Sementes",
+    "descricao": "Empada assada de massa integral recheada com abóbora, finalizada com sementes de abóbora e ervas.",
+    "ingredientes": [
+      "trigo-integral",
+      "abobora",
+      "semente-de-abobora",
+      "ervas"
+    ],
+    "preco": 12.9,
+    "foto": "img/empada-abobora.png",
+    "categoria": "tradicionais"
+  },
+  {
+    "id": 24,
+    "nome": "Mini Pizza de Tomate e Queijo",
+    "descricao": "Mini pizza de massa folhada, coberta com molho de tomate, queijo derretido e tomate fresco.",
+    "ingredientes": [
+      "trigo",
+      "queijo",
+      "tomate",
+      "manjericao"
+    ],
+    "preco": 13.9,
+    "foto": "img/mini-pizza.png",
+    "categoria": "tradicionais"
+  },
+  {
+    "id": 26,
+    "nome": "Pão Carinha de Porquinho",
+    "descricao": "Pãozinho artesanal modelado em formato de porquinho, fofinho por dentro e dourado por fora.",
+    "ingredientes": [
+      "trigo",
+      "fermento",
+      "agua",
+      "sal"
+    ],
+    "preco": 6.9,
+    "foto": "img/pao-porquinho.png",
+    "categoria": "tradicionais"
+  },
+  {
+    "id": 27,
+    "nome": "Bolo Invertido de Banana Caramelizada",
+    "descricao": "Bolo caseiro fofinho coberto com bananas caramelizadas, assado em formato de bolo inglês.",
+    "ingredientes": [
+      "trigo",
+      "banana",
+      "ovo",
+      "acucar-demerara",
+      "manteiga"
+    ],
+    "preco": 16.9,
+    "foto": "img/bolo-banana-caramelizada.png",
+    "categoria": "tradicionais"
+  },
+  {
+    "id": 28,
+    "nome": "Pãezinhos Tartaruga Integrais",
+    "descricao": "Pãezinhos integrais modelados em formato de tartaruga, cobertos com mix de sementes de girassol, chia e gergelim.",
+    "ingredientes": [
+      "trigo-integral",
+      "fermento",
+      "semente-de-girassol",
+      "chia",
+      "gergelim"
+    ],
+    "preco": 8.9,
+    "foto": "img/pao-tartaruga.png",
+    "categoria": "tradicionais"
+  },
+  {
+    "id": 30,
+    "nome": "Kit Lanche Natural com Mamão e Suco",
+    "descricao": "Kit completo com sanduíche natural em pão integral, potinho de mamão picado e suco natural — tudo pronto para a lancheira.",
+    "ingredientes": [
+      "trigo-integral",
+      "mamao",
+      "alface",
+      "fruta-vermelha"
+    ],
+    "preco": 18.9,
+    "foto": "img/kit-mamao-suco-sanduiche.png",
+    "categoria": "tradicionais"
+  }
+]

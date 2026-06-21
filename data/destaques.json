@@ -1,0 +1,62 @@
+[
+  {
+    "id": 19,
+    "nome": "Biscoitinhos Hello Kitty",
+    "descricao": "Biscoitos amanteigados caseiros, modelados à mão em formatos divertidos para alegrar a lancheira",
+    "ingredientes": ["Trigo", "Manteiga", "Ovos", "Açúcar Demerara"],
+    "preco": 13.90,
+    "foto": "img/biscoito-hello-kitty.png",
+    "categoria": "tradicionais",
+    "destaque": true
+  },
+  {
+    "id": 23,
+    "nome": "Empada de Abóbora com Sementes",
+    "descricao": "Empada assada de massa integral recheada com abóbora, finalizada com sementes e ervas",
+    "ingredientes": ["Trigo Integral", "Abóbora", "Sementes de Abóbora", "Ervas"],
+    "preco": 12.90,
+    "foto": "img/empada-abobora.png",
+    "categoria": "tradicionais",
+    "destaque": true
+  },
+  {
+    "id": 25,
+    "nome": "Lanche Natural Roxo com Salada",
+    "descricao": "Pão colorido naturalmente com beterraba, recheado com alface, cenoura e beterraba ralada",
+    "ingredientes": ["Trigo", "Beterraba", "Cenoura", "Alface"],
+    "preco": 15.90,
+    "foto": "img/lanche-natural-roxo.png",
+    "categoria": "vegetarianos",
+    "destaque": true
+  },
+  {
+    "id": 27,
+    "nome": "Bolo Invertido de Banana Caramelizada",
+    "descricao": "Bolo caseiro fofinho coberto com bananas caramelizadas, assado em formato de bolo inglês",
+    "ingredientes": ["Trigo", "Banana", "Ovos", "Açúcar Demerara", "Manteiga"],
+    "preco": 16.90,
+    "foto": "img/bolo-banana-caramelizada.png",
+    "categoria": "tradicionais",
+    "destaque": true
+  },
+  {
+    "id": 28,
+    "nome": "Pãezinhos Tartaruga Integrais",
+    "descricao": "Pãezinhos integrais modelados em formato de tartaruga, com mix de sementes",
+    "ingredientes": ["Trigo Integral", "Fermento", "Sementes de Girassol", "Chia", "Gergelim"],
+    "preco": 8.90,
+    "foto": "img/pao-tartaruga.png",
+    "categoria": "tradicionais",
+    "destaque": true
+  },
+  {
+    "id": 30,
+    "nome": "Kit Lanche Natural com Mamão e Suco",
+    "descricao": "Kit completo com sanduíche natural, potinho de mamão picado e suco natural",
+    "ingredientes": ["Trigo Integral", "Mamão", "Alface", "Fruta Vermelha"],
+    "preco": 18.90,
+    "foto": "img/kit-mamao-suco-sanduiche.png",
+    "categoria": "tradicionais",
+    "destaque": true
+  }
+]

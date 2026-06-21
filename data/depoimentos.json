@@ -1,0 +1,32 @@
+[
+  {
+    "nome": "Letícia Silva",
+    "foto": "img/depoimento-leticia-silva.png",
+    "avaliacao": 5,
+    "texto": "Meu filho adorou as refeições! Ele que pede para levar a lancheira da Nutri 4 Kids todos os dias. Muito bom mesmo!"
+  },
+  {
+    "nome": "João Santos",
+    "foto": "https://d2xsxph8kpxj0f.cloudfront.net/310419663028842172/mWEmFQdviMoBiXyuhhjhAL/testimonial-2-man-oQxMuoAThb8Gnm39ZMDBHv.webp",
+    "avaliacao": 5,
+    "texto": "Excelente qualidade e variedade. Minha filha come bem melhor agora. Recomendo para todas as mães!"
+  },
+  {
+    "nome": "Carla Oliveira",
+    "foto": "https://d2xsxph8kpxj0f.cloudfront.net/310419663028842172/mWEmFQdviMoBiXyuhhjhAL/testimonial-3-woman2-Ht6dqFaUDKpaKJjcJdpNf9.webp",
+    "avaliacao": 5,
+    "texto": "Prático, saudável e delicioso! Resolveu meu problema de acordar cedo para preparar lancheira."
+  },
+  {
+    "nome": "Pedro Costa",
+    "foto": "https://d2xsxph8kpxj0f.cloudfront.net/310419663028842172/mWEmFQdviMoBiXyuhhjhAL/testimonial-4-man2-RM6MYKMYQh4xzBeL7EyRCg.webp",
+    "avaliacao": 5,
+    "texto": "Confiança total! Sei que meu filho está comendo algo nutritivo e feito com amor. Parabéns à Ana!"
+  },
+  {
+    "nome": "Danielle Akemi",
+    "foto": "img/depoimento-danielle-akemi.png",
+    "avaliacao": 5,
+    "texto": "Ingredientes frescos, sem conservantes. Exatamente o que eu procurava para minha família."
+  }
+]

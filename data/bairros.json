@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "bairro": "Centro",
+    "taxaEntrega": 5.00
+  },
+  {
+    "id": 2,
+    "bairro": "Santa Mônica",
+    "taxaEntrega": 8.00
+  },
+  {
+    "id": 3,
+    "bairro": "Zona Norte",
+    "taxaEntrega": 10.00
+  },
+  {
+    "id": 4,
+    "bairro": "Zona Sul",
+    "taxaEntrega": 12.00
+  },
+  {
+    "id": 5,
+    "bairro": "Vila Mariana",
+    "taxaEntrega": 7.50
+  },
+  {
+    "id": 6,
+    "bairro": "Pinheiros",
+    "taxaEntrega": 9.00
+  },
+  {
+    "id": 7,
+    "bairro": "Itaim Bibi",
+    "taxaEntrega": 11.00
+  },
+  {
+    "id": 8,
+    "bairro": "Consolação",
+    "taxaEntrega": 6.00
+  },
+  {
+    "id": 9,
+    "bairro": "Jardins",
+    "taxaEntrega": 8.50
+  },
+  {
+    "id": 10,
+    "bairro": "Vila Madalena",
+    "taxaEntrega": 9.50
+  }
+]

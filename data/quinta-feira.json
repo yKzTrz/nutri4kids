@@ -1,0 +1,16 @@
+[
+  {
+    "id": 22,
+    "nome": "Biscoitinhos dos Bichinhos",
+    "descricao": "Biscoitinhos amanteigados estampados com carinhas de coelhinho, elefante e macaco — diversão garantida na lancheira.",
+    "preco": 11.9,
+    "foto": "img/biscoito-bichinhos.png"
+  },
+  {
+    "id": 27,
+    "nome": "Bolo Invertido de Banana Caramelizada",
+    "descricao": "Bolo caseiro fofinho coberto com bananas caramelizadas, assado em formato de bolo inglês.",
+    "preco": 16.9,
+    "foto": "img/bolo-banana-caramelizada.png"
+  }
+]

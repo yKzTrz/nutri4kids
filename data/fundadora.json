@@ -1,0 +1,16 @@
+{
+  "nome": "Ana Silva",
+  "cargo": "Fundadora e Nutricionista",
+  "foto": "images/fundadora.jpg",
+  "titulo": "Alimentação saudável para crianças pode ser simples e deliciosa",
+  "descricao": "Sou nutricionista apaixonada por ajudar famílias a oferecerem refeições mais saudáveis para seus filhos. A Nutri 4 Kids nasceu com o propósito de facilitar a rotina dos pais sem abrir mão da qualidade nutricional.",
+  "missao": "Transformar a forma como as crianças se alimentam, oferecendo refeições nutritivas, saudáveis e deliciosas que os pais possam confiar.",
+  "valores": [
+    "Qualidade dos ingredientes",
+    "Saúde e bem-estar infantil",
+    "Transparência e confiança",
+    "Inovação em alimentação saudável",
+    "Sustentabilidade"
+  ],
+  "whatsapp": "https://wa.me/5511999999999?text=Olá%20Ana!%20Gostaria%20de%20conhecer%20mais%20sobre%20a%20Nutri%204%20Kids"
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "id": 29,
+    "nome": "Potinho de Manga Picada",
+    "descricao": "Manga fresca picada em cubos, embalada em potinho individual prático para a lancheira.",
+    "ingredientes": [
+      "manga"
+    ],
+    "preco": 6.5,
+    "foto": "img/pote-manga.png",
+    "categoria": "sem_lactose"
+  }
+]

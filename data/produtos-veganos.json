@@ -1,0 +1,41 @@
+[
+  {
+    "id": 25,
+    "nome": "Lanche Natural Roxo com Salada",
+    "descricao": "Pão colorido naturalmente com beterraba, recheado com alface, cenoura e beterraba ralada.",
+    "ingredientes": [
+      "trigo",
+      "beterraba",
+      "cenoura",
+      "alface"
+    ],
+    "preco": 15.9,
+    "foto": "img/lanche-natural-roxo.png",
+    "categoria": "veganos"
+  },
+  {
+    "id": 26,
+    "nome": "Pão Carinha de Porquinho",
+    "descricao": "Pãozinho artesanal modelado em formato de porquinho, fofinho por dentro e dourado por fora.",
+    "ingredientes": [
+      "trigo",
+      "fermento",
+      "agua",
+      "sal"
+    ],
+    "preco": 6.9,
+    "foto": "img/pao-porquinho.png",
+    "categoria": "veganos"
+  },
+  {
+    "id": 29,
+    "nome": "Potinho de Manga Picada",
+    "descricao": "Manga fresca picada em cubos, embalada em potinho individual prático para a lancheira.",
+    "ingredientes": [
+      "manga"
+    ],
+    "preco": 6.5,
+    "foto": "img/pote-manga.png",
+    "categoria": "veganos"
+  }
+]

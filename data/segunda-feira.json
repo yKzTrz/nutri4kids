@@ -1,0 +1,23 @@
+[
+  {
+    "id": 19,
+    "nome": "Biscoitinhos Hello Kitty",
+    "descricao": "Biscoitos amanteigados caseiros, modelados à mão em formatos divertidos para alegrar a lancheira.",
+    "preco": 13.9,
+    "foto": "img/biscoito-hello-kitty.png"
+  },
+  {
+    "id": 24,
+    "nome": "Mini Pizza de Tomate e Queijo",
+    "descricao": "Mini pizza de massa folhada, coberta com molho de tomate, queijo derretido e tomate fresco.",
+    "preco": 13.9,
+    "foto": "img/mini-pizza.png"
+  },
+  {
+    "id": 29,
+    "nome": "Potinho de Manga Picada",
+    "descricao": "Manga fresca picada em cubos, embalada em potinho individual prático para a lancheira.",
+    "preco": 6.5,
+    "foto": "img/pote-manga.png"
+  }
+]
